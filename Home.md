@@ -2,7 +2,7 @@
 
 ## Execution Order
 
-Se | Fro | Jo|W|Gro|Ha|O|L
+Se | Fro | Jo | W | Gro | Ha | O | L
 
 **Se**lect  
 **Fro**m  
@@ -15,7 +15,7 @@ Se | Fro | Jo|W|Gro|Ha|O|L
 
 ## Writing Order 
 
-Fro|Jo|W|Gro|Ha|Se|O|L
+Fro | Jo | W | Gro | Ha | Se | O | L
 **Fro**m  
 **Jo**in  
 **W**here  
