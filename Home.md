@@ -16,6 +16,7 @@ Se | Fro | Jo | W | Gro | Ha | O | L
 ## Writing Order 
 
 Fro | Jo | W | Gro | Ha | Se | O | L
+
 **Fro**m  
 **Jo**in  
 **W**here  
