@@ -6,8 +6,7 @@ Execution Order
 
 Se|Fro|Jo|W|Gro|Ha|O|L
 
-**Se**lect
-
+**Se**lect  
 **Fro**m
 
 **Jo**in
