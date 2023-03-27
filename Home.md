@@ -11,8 +11,11 @@ Se|Fro|Jo|W|Gro|Ha|O|L
 **Fro**m
 
 **Jo**in
+
 **W**here
+
 **Gro**up by
+
 **Ha**ving
 **O**rder by
 **L**imit
