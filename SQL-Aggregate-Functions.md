@@ -1,7 +1,7 @@
 
 COUNT(): This function counts the number of rows that meet a certain condition. For example, to count the number of rows in a table:   
 _Esta función cuenta el número de filas que cumplen con cierta condición. Por ejemplo, para contar el número de filas en una tabla:_   
-![image](https://user-images.githubusercontent.com/116538899/228089726-b480cba7-2d8f-46d5-b642-cce18fddefd1.png){: .center}
+![image](https://user-images.githubusercontent.com/116538899/228089726-b480cba7-2d8f-46d5-b642-cce18fddefd1.png)
 
 SUM(): This function adds up the values in a column. For example, to sum the values in the sales column in a table:  
 _Esta función suma los valores de una columna. Por ejemplo, para sumar los valores de la columna sales en una tabla:_  
