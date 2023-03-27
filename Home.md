@@ -18,11 +18,11 @@ Se|Fro|Jo|W|Gro|Ha|O|L
 Writing Order 
 
 Fro|Jo|W|Gro|Ha|Se|O|L
-**Fro**m
-**Jo**in
-**W**here
-**Gro**up by
-**Ha**ving
-**Se**lect
-**O**rder by
-**L**imit
+**Fro**m  
+**Jo**in  
+**W**here  
+**Gro**up by  
+**Ha**ving  
+**Se**lect  
+**O**rder by  
+**L**imit  
