@@ -29,7 +29,7 @@ Fro | Jo | W | Gro | Ha | Se | O | L
 
 
 
-**(*) **: _Esta posición es opcional por si se requiere utilizar alguna función adicional, A continuación hay una lista de funciones más utilizadas_:  
+**(*)**: _Esta posición es opcional por si se requiere utilizar alguna función adicional, A continuación hay una lista de funciones más utilizadas_:  
  
 COUNT: cuenta el número de filas en una columna o un grupo de columnas  
 SUM: calcula la suma de los valores en una columna o un grupo de columnas 
