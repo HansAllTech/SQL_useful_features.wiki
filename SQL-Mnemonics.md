@@ -21,7 +21,7 @@ Fro | Jo | W | Gro | Ha | Se | O | L
 **W**here  
 **Gro**up by  
 **Ha**ving  
-**Se**lect
+**Se**lect  
 (*)     
 **O**rder by  
 **L**imit  
