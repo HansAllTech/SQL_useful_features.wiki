@@ -1,6 +1,6 @@
 # SQL Mnemonics
 
-## Execution Order
+## Writing Order
 
 Se | Fro | Jo | W | Gro | Ha | O | L
 
@@ -13,7 +13,7 @@ Se | Fro | Jo | W | Gro | Ha | O | L
 **O**rder by   
 **L**imit  
 
-## Writing Order 
+## Execution Order 
 
 Fro | Jo | W | Gro | Ha | Se | O | L
 
