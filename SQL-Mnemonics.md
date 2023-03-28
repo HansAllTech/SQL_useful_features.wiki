@@ -1,5 +1,3 @@
-# SQL Mnemonics
-
 ## Writing Order
 
 Se | Fro | Jo | W | Gro | Ha | O | L
