@@ -14,5 +14,7 @@ Error code
 1146: Tabla desconocida    
 1215: Incapaz de agregar restricción de clave externa   
 1265: Función o procedimiento almacenado no existe  
-1451: Violación de la restricción de clave externa  
+1451: Violación de la restricción de clave externa   
+1305: FUNCTION sandia_clothing.SUMi does not exist	
+
 
