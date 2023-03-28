@@ -22,7 +22,7 @@ Fro | Jo | W | Gro | Ha | Se | O | L
 **Gro**up by  
 **Ha**ving  
 **Se**lect
-(*)    
+(*)     
 **O**rder by  
 **L**imit  
 
