@@ -18,4 +18,8 @@ Error code
 1451: Violación de la restricción de clave externa   
 1305: FUNCTION sandia_clothing.SUMi does not exist	
 
+1248: Every derived table must have its own alias
+
+
+
 
